@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@veletbuyudu · İnteraktif Testler &amp; Oyunlar</title>
+  <meta name="description" content="@veletbuyudu çocukluk, okul ve mahalle nostaljisi interaktif testleri. Testi çöz, Hikaye kartını indir!" />
+  <style>
+    :root {
+      --bg: #0f1020;
+      --card: rgba(25, 27, 52, 0.88);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f8fafc;
+      --muted: #b6bdd6;
+      --accent: #ffbe3b;
+      --accent-2: #ff5e7e;
+      --teal: #2dd4bf;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 10%, #272257 0%, #0f1020 55%, #090a14 100%);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      padding: 28px 16px 48px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 520px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    header {
+      text-align: center;
+      padding: 12px 0 4px;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 190, 59, 0.14);
+      border: 1px solid rgba(255, 190, 59, 0.35);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.5;
+    }
+    .test-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .test-card.live {
+      border-color: rgba(255, 190, 59, 0.45);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    .test-card.live:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+    .test-card.soon {
+      opacity: 0.65;
+      cursor: default;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .tag-live {
+      background: rgba(45, 212, 191, 0.18);
+      color: var(--teal);
+      border: 1px solid rgba(45, 212, 191, 0.4);
+    }
+    .tag-soon {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--muted);
+    }
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
+    .card-desc {
+      color: var(--muted);
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+    .cta-btn {
+      margin-top: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #13111c;
+      font-weight: 800;
+      font-size: 0.96rem;
+    }
+    footer {
+      text-align: center;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.84rem;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand-pill">🎞 @veletbuyudu</div>
+      <h1>Test &amp; Oyun Merkezi</h1>
+      <p class="lead">Testini çöz, sonucunu Instagram Hikaye kartı olarak indir ve yorumlarda skorunu paylaş!</p>
+    </header>
+
+    <a class="test-card live" href="./karne-testi/">
+      <div class="card-top">
+        <span class="tag tag-live">● CANLI</span>
+        <span>🎒 8 Soru · 60 sn</span>
+      </div>
+      <div class="card-title">2010'lar Çocukluk Karnen Nasıl Olurdu?</div>
+      <p class="card-desc">
+        Kantin sırasından Oyun Skor'a, akıllı tahta krizinden karne günü eve yürüyüşe… Resmî karneni ve Hikaye kartını çıkar!
+      </p>
+      <div class="cta-btn">Teste Başla →</div>
+    </a>
+
+    <div class="test-card soon" aria-disabled="true">
+      <div class="card-top">
+        <span class="tag tag-soon">YAKINDA</span>
+        <span>🪙 Can'ın Hikayesi</span>
+      </div>
+      <div class="card-title">Can'ın Hikayesi'nde Hangi Karaktersin?</div>
+      <p class="card-desc">Can mı, kedi Taso mu, Bakkal Amca mı yoksa Misafir Çocuğu mu? Çok yakında burada!</p>
+    </div>
+
+    <div class="test-card soon" aria-disabled="true">
+      <div class="card-top">
+        <span class="tag tag-soon">YAKINDA</span>
+        <span>🥪 Okul &amp; Kantin</span>
+      </div>
+      <div class="card-title">5 TL ile Kantin Bütçe Savaşı</div>
+      <p class="card-desc">Teneffüste 5 dakikan ve 5 TL'n var — bakalım kantinden karnın doyarak çıkabilecek misin?</p>
+    </div>
+
+    <footer>
+      <div>Tüm testler cihazında çalışır, kişisel veri toplamaz.</div>
+      <div>Instagram: <a href="https://www.instagram.com/veletbuyudu/" target="_blank" rel="noopener noreferrer">@veletbuyudu</a></div>
+    </footer>
+  </main>
+</body>
+</html>

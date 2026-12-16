@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2010'lar Çocukluk Karnen · @veletbuyudu</title>
+  <meta name="description" content="8 soruda 2010'lar okul ve mahalle karneni çıkar, Hikaye kartını indir! (@veletbuyudu)" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <main class="shell">
+    <header class="topbar">
+      <span class="brand-pill">🎞 @veletbuyudu</span>
+      <span class="edition-tag">2010'LAR KARNE TESTİ</span>
+    </header>
+
+    <!-- START SCREEN -->
+    <section id="screen-start" class="card active">
+      <div class="badge">60 SANİYEDE NOSTALJİ</div>
+      <h1>2010'lar Çocukluk Karnen Nasıl Olurdu?</h1>
+      <p class="lead">
+        Kantin sırasından Oyun Skor'a, akıllı tahta krizinden karne günü eve yürüyüşe…
+        8 hızlı soruyu cevapla, <strong>resmî 2010'lar karneni</strong> ve Instagram Hikaye kartını al!
+      </p>
+
+      <div class="field-group">
+        <label for="nickname-input">Karnede yazacak adın veya lakabın (isteğe bağlı)</label>
+        <input
+          id="nickname-input"
+          type="text"
+          maxlength="22"
+          placeholder="Örn: Arka Sıra Can"
+          autocomplete="off"
+        />
+      </div>
+
+      <button id="btn-start" class="btn-primary" type="button">
+        Karnemi Çıkar 🎒
+      </button>
+
+      <p class="privacy-note">
+        Tamamen cihazında çalışır, veri toplamaz. Sadece eğlence ve nostalji için!
+      </p>
+    </section>
+
+    <!-- QUIZ SCREEN -->
+    <section id="screen-quiz" class="card" hidden>
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="progress-label">Soru 1 / 8</span>
+          <span id="progress-percent">%13</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-bar" class="progress-fill" style="width: 12.5%"></div>
+        </div>
+      </div>
+
+      <h2 id="question-text" class="question-title"></h2>
+      <div id="options-list" class="options-grid"></div>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="screen-result" class="card result-card" hidden>
+      <div class="karne-sheet">
+        <div class="karne-header">
+          <div>
+            <div class="karne-school">VELET BÜYÜDÜ İLKÖĞRETİM &amp; ORTAOKULU</div>
+            <div class="karne-title">2010'LAR ÇOCUKLUK KARNESİ</div>
+          </div>
+          <div id="karne-stamp" class="stamp-badge">TAKDİR</div>
+        </div>
+
+        <div class="student-row">
+          <div>
+            <span class="meta-label">ÖĞRENCİ</span>
+            <strong id="result-student">Efsane Öğrenci</strong>
+          </div>
+          <div>
+            <span class="meta-label">UNVAN</span>
+            <strong id="result-persona">Kantin Ekonomisti</strong>
+          </div>
+        </div>
+
+        <p id="result-summary" class="persona-desc"></p>
+
+        <div id="grades-list" class="grades-table"></div>
+
+        <div class="karne-footer">
+          <span>Sınıf Öğretmeni: <strong>@veletbuyudu</strong></span>
+          <span>Durum: <strong>Sınıfı Nostaljiyle Geçti ✨</strong></span>
+        </div>
+      </div>
+
+      <div class="actions-stack">
+        <button id="btn-download-story" class="btn-primary" type="button">
+          Hikaye Kartını İndir (PNG) 📲
+        </button>
+        <div class="actions-row">
+          <button id="btn-copy-comment" class="btn-secondary" type="button">
+            Yorum Metnini Kopyala 💬
+          </button>
+          <button id="btn-retry" class="btn-ghost" type="button">
+            Tekrar Çöz ↻
+          </button>
+        </div>
+      </div>
+
+      <p id="copy-feedback" class="copy-feedback" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <canvas id="story-canvas" width="1080" height="1920" hidden></canvas>
+  <script src="app.js"></script>
+</body>
+</html>

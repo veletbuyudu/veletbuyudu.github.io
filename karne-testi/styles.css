@@ -1,0 +1,356 @@
+:root {
+  --bg: #0c1222;
+  --bg-card: #141d34;
+  --bg-elevated: #1b2644;
+  --border: rgba(255, 222, 148, 0.16);
+  --amber: #f6b73c;
+  --amber-strong: #ffcb57;
+  --cream: #fff6e0;
+  --muted: #b6c2dc;
+  --paper: #fcf5e3;
+  --paper-ink: #1d2233;
+  --stamp: #c62828;
+  --green: #208c55;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, #1c294d 0%, var(--bg) 62%);
+  color: var(--cream);
+  display: flex;
+  justify-content: center;
+  padding: 20px 14px 40px;
+}
+
+.bg-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(480px 300px at 15% 10%, rgba(246, 183, 60, 0.12), transparent 70%),
+    radial-gradient(420px 280px at 85% 85%, rgba(77, 136, 255, 0.12), transparent 70%);
+}
+
+.shell {
+  width: 100%;
+  max-width: 520px;
+  position: relative;
+  z-index: 1;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  gap: 8px;
+}
+
+.brand-pill,
+.edition-tag {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid var(--border);
+  color: var(--amber-strong);
+}
+
+.edition-tag {
+  color: var(--muted);
+}
+
+.card {
+  background: rgba(20, 29, 52, 0.94);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 24px 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #161b29;
+  background: var(--amber);
+  padding: 5px 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  line-height: 1.18;
+  color: var(--cream);
+}
+
+.lead {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.field-group {
+  margin-bottom: 18px;
+}
+
+.field-group label {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.field-group input {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: var(--bg-elevated);
+  color: var(--cream);
+  font-size: 15px;
+  outline: none;
+}
+
+.field-group input:focus {
+  border-color: var(--amber);
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-ghost {
+  width: 100%;
+  border: 0;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--amber-strong), #ea981b);
+  color: #181a22;
+}
+
+.btn-secondary {
+  background: var(--bg-elevated);
+  color: var(--cream);
+  border: 1px solid var(--border);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.btn-primary:active,
+.btn-secondary:active,
+.btn-ghost:active {
+  transform: scale(0.985);
+}
+
+.privacy-note {
+  margin: 14px 0 0;
+  font-size: 12px;
+  color: #8f9bb8;
+  text-align: center;
+}
+
+.progress-wrap {
+  margin-bottom: 18px;
+}
+
+.progress-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--amber-strong);
+  margin-bottom: 8px;
+}
+
+.progress-track {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--amber), #ffe08a);
+  transition: width 0.22s ease;
+}
+
+.question-title {
+  margin: 0 0 16px;
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.options-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 14px 15px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: var(--bg-elevated);
+  color: var(--cream);
+  font-size: 14.5px;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: border-color 0.14s ease, transform 0.1s ease, background 0.14s ease;
+}
+
+.option-btn:hover {
+  border-color: var(--amber);
+  background: #223055;
+}
+
+.option-btn:active {
+  transform: scale(0.99);
+}
+
+.karne-sheet {
+  background: var(--paper);
+  color: var(--paper-ink);
+  border-radius: 16px;
+  padding: 18px 16px;
+  border: 3px solid #d4b97c;
+  box-shadow: inset 0 0 0 2px rgba(155, 118, 45, 0.25);
+  margin-bottom: 16px;
+}
+
+.karne-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 2px dashed rgba(29, 34, 51, 0.22);
+}
+
+.karne-school {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #6f5b33;
+}
+
+.karne-title {
+  font-size: 18px;
+  font-weight: 900;
+  margin-top: 2px;
+}
+
+.stamp-badge {
+  border: 2.5px solid var(--stamp);
+  color: var(--stamp);
+  font-size: 11px;
+  font-weight: 900;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transform: rotate(-6deg);
+  white-space: nowrap;
+}
+
+.student-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 12px 0;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(212, 185, 124, 0.22);
+}
+
+.meta-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 800;
+  color: #6b5a38;
+  letter-spacing: 0.06em;
+}
+
+.student-row strong {
+  font-size: 14px;
+}
+
+.persona-desc {
+  margin: 0 0 12px;
+  font-size: 13.5px;
+  line-height: 1.48;
+  color: #2f364b;
+}
+
+.grades-table {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+
+.grade-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(29, 34, 51, 0.1);
+  font-size: 13px;
+}
+
+.grade-score {
+  font-weight: 900;
+  color: var(--green);
+}
+
+.karne-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1.5px solid rgba(29, 34, 51, 0.16);
+  font-size: 11.5px;
+  color: #464e66;
+}
+
+.actions-stack {
+  display: grid;
+  gap: 10px;
+}
+
+.actions-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.copy-feedback {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--amber-strong);
+  min-height: 18px;
+}
